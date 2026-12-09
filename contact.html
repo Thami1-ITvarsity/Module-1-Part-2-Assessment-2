@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Contact | Pine City Mall</title>
+        <style>
+            body {
+                margin: 0;
+                background-color: #151515;
+                color: #eeeeee;
+                font-family: Arial, sans-serif;
+                font-size: 16px;
+                line-height: 1.5;
+                text-align: center;
+            }
+
+            a {
+                color: #efb768;
+            }
+
+            h1 {
+                margin: 0;
+                font-size: 32px;
+            }
+
+            h2 {
+                color: #efb768;
+            }
+
+            .header {
+                padding: 22px 12px;
+                background-color: #211b18;
+            }
+
+            .header p {
+                margin: 8px 0;
+            }
+
+            .menu {
+                padding: 10px;
+                border-bottom: 1px solid #65513b;
+            }
+
+            .menu a {
+                display: inline-block;
+                padding: 8px;
+            }
+
+            .content {
+                width: 90%;
+                max-width: 1050px;
+                margin: 24px auto;
+            }
+
+            .intro {
+                max-width: 760px;
+                margin: 18px auto;
+            }
+
+            .feature {
+                width: 100%;
+                max-width: 900px;
+                max-height: 340px;
+                object-fit: contain;
+            }
+
+            .caption, .credit {
+                font-size: 14px;
+            }
+
+            .info {
+                width: 100%;
+                max-width: 740px;
+                margin: 20px auto;
+                border-collapse: collapse;
+            }
+
+            .info th, .info td {
+                padding: 8px;
+                border: 1px solid #555555;
+                text-align: left;
+            }
+
+            .field {
+                width: 85%;
+                max-width: 400px;
+                padding: 8px;
+                font-family: Arial, sans-serif;
+                font-size: 16px;
+            }
+
+            .button {
+                padding: 10px;
+                background-color: #efb768;
+                color: #151515;
+                border: 1px solid #efb768;
+                font-size: 16px;
+            }
+
+            .footer {
+                width: 90%;
+                max-width: 1050px;
+                margin: 35px auto 0;
+                padding: 16px 0;
+                border-top: 1px solid #65513b;
+                font-size: 14px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="header">
+            <h1>Pine City Mall</h1>
+            <p>Questionable shops. Excellent parking.</p>
+        </div>
+        <div class="menu">
+            <a href="index.html">Home</a> |
+            <a href="about.html">About</a> |
+            <a href="map.html">Map</a> |
+            <a href="shops.html">Shops</a> |
+            <a href="movies.html">Cinema</a> |
+            <a href="contact.html">Contact</a>
+        </div>
+        <div class="content">
+            <h2>Contact management. They have a building.</h2>
+            <img class="feature" src="images/kremlin.jpg" alt="The Moscow Kremlin seen from the river, used as a joke head-office photograph.">
+            <p class="caption">Head office, allegedly. Actual photo: the Moscow Kremlin, Russia.</p>
+            <h2>IT Varsity contact details</h2>
+            <table class="info">
+                <tr><th>Published address</th><td>Durban, 4001, South Africa</td></tr>
+                <tr><th>WhatsApp</th><td>065 537 2615</td></tr>
+                <tr><th>Email</th><td>courses@itvarsity.org</td></tr>
+            </table>
+            <p class="credit">Course-provider details from <a href="https://itvarsity.org/contactus/">IT Varsity's contact page</a>.</p>
+            <h2>Opening hours, officially</h2>
+            <table class="info">
+                <tr><th>Every day</th><td>09:00-17:00</td></tr>
+                <tr><th>Unofficial policy</th><td>If the lights are on, come buy something.</td></tr>
+            </table>
+            <h2>Excellent parking: X9</h2>
+            <p class="intro">The parking and exit are beside X9, at the end of the treasure trail. There is plenty of room, including for cars financed beyond reasonable confidence.</p>
+            <h2>Toilets: X8</h2>
+            <p class="intro">Beside the cinema end of the trail. Follow X8 on the map. No special offer applies.</p>
+            <div>
+                <h2>Tell us your story</h2>
+                <!-- Front-end practice form: this reloads the page and does not send a message. -->
+                <form action="contact.html">
+                    <p><label for="visitor-name">Your name</label><br>
+                    <input class="field" type="text" id="visitor-name"></p>
+                    <p><label for="visitor-email">Your email</label><br>
+                    <input class="field" type="text" id="visitor-email"></p>
+                    <p><label for="visitor-message">Your message</label><br>
+                    <textarea class="field" id="visitor-message" rows="6"></textarea></p>
+                    <p><input class="button" type="submit" value="Leave a message"></p>
+                </form>
+            </div>
+        </div>
+        <div class="footer">
+            <p><a href="corner-cut-cubes.html">Corner Cut Cubes</a> | <a href="fourth-down-discounts.html">Fourth Down Discounts</a> | <a href="trust-me-bro-barbells.html">Trust Me Bro Barbells</a></p>
+            <p><a href="apex-ish-sim-racing.html">Apex-ish Sim Racing</a> | <a href="flux-auto-imports.html">Flux Auto Imports</a> | <a href="probably-peptides.html">Probably Peptides</a></p>
+            <p><a href="try-not-to-sink.html">Try Not to Sink</a> | <a href="the-fast-and-the-financed.html">The Fast and the Financed</a> | <a href="back-to-the-monthly-payment.html">Back to the Monthly Payment</a></p>
+            <p><a href="credits.html">Pictures and sources</a></p>
+        </div>
+    </body>
+</html>
